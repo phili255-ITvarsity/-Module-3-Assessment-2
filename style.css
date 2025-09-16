@@ -1,0 +1,186 @@
+html{
+    height: 100%;
+}
+body{
+    font-family: sans-serif;
+
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.body-home{
+    background-image: url(images/background-image.png);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.body-meals{
+    background-image: url(images/menu\ background\ 1.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+input(type=checkbok){
+    display:none;
+}
+
+input(type=checkbox)+ label::before{
+    font-family:awesame;
+    display: inline block;
+
+    counter: /foc8;
+    letter-spacing:10px;
+    font-size:20px;
+}
+
+input(type=checkbok) :checked+ label:before{
+    counter:\f14a ;
+
+}
+
+
+
+#header{
+    background-color: #2196f3;
+    width: 100%;
+    height: 60px;
+    top: 0;
+
+    position: fixed;
+    overflow: hidden;
+
+    text-align: center;
+
+
+}
+
+#header .left-arrow {
+    float: left;
+    padding: 13px 0px 0px 13px;
+    color: #ffffff;
+    width: 40px;
+}
+
+#header #logo-text{
+    width: 50px;
+    padding-top: 14px;
+
+}
+
+#home{
+    margin-top: 60px;
+}
+
+.home-menu-item{
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bolder;
+    text-align: center;
+    border: 5px solid #ffffff;
+
+    display: block;
+    margin: auto;
+    margin-bottom: 10px;
+    width: 80%;
+}
+
+#body-meals{
+  padding-top: 50px;
+}
+
+#starters{
+    margin-top: 60px;
+}
+
+.meals-list a{
+    text-decoration: none;
+
+}
+
+.meals-list-item{
+    border: 5px solid #1a1a1a;
+    margin: 10px;
+}
+
+.meals-list-item h1{
+    font-weight: bolder;
+    font-size: 20px;
+    color: #1a1a1a;
+    padding: 10px;
+}
+
+.meals-list-item i{
+    float: right;
+    color:#1a1a1a ;
+    padding: 20px;
+}
+
+.meals-list-item p{
+    font-size: 15px;
+    font-style: italic;
+    color: #4d4d4d;
+    margin-top: 7px;
+    padding-left: 10px;
+}
+
+.recipe{
+    padding-top: 50px;
+}
+
+.recipe-details img{
+    width: 100%;
+    
+}
+
+.recipe-details h1{
+    font-size: 25px;
+    text-align: center;
+    border: 5px solid #1a1a1a;
+    margin: 10px;
+    padding: 5px;
+}
+
+.recipe-details h2{
+    font-size: 20px;
+    text-align: left;
+    margin: 0;
+    margin: 10px;
+}
+
+.recipe-details-info{
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.recipe-details-info p{
+    font-size: 13px;
+    display: inline-block;
+}
+
+.recipe-details-ingredlents label{
+    line-height: 25px;
+    margin-left: 10px;
+
+}
+
+.recipe-details-steps ol{
+    padding: 28px;
+}
+
+
+
+
+
+
+
+
+    
